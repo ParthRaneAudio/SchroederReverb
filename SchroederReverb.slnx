@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="SchroederReverb.vcxproj" Id="ed3d948d-c398-4ef9-97a0-2038a47ac492" />
+</Solution>
