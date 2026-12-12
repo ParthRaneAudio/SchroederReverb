@@ -139,10 +139,12 @@
     </Manifest>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="audioFunctions.cpp" />
     <ClCompile Include="Audio_io.cpp" />
     <ClCompile Include="SchroederReverb.cpp" />
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="audioFunctions.h" />
     <ClInclude Include="Audio_io.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />

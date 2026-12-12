@@ -32,7 +32,7 @@ bool loadWav(const std::string& filePath, std::vector<double>& buffer, SF_INFO& 
     std::cout << "Loaded: " << filePath << "\n";
     std::cout << "Sample rate: " << fileInfo.samplerate << "\n";
     std::cout << "Channels: " << fileInfo.channels << "\n";
-    std::cout << "Frames: " << fileInfo.frames << "\n";
+    std::cout << "Frames: " << fileInfo.frames << "\n";    
 
     return true;
 }

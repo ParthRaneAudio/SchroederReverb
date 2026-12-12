@@ -21,9 +21,15 @@
     <ClCompile Include="Audio_io.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="audioFunctions.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Audio_io.h">
+      <Filter>Source Files</Filter>
+    </ClInclude>
+    <ClInclude Include="audioFunctions.h">
       <Filter>Source Files</Filter>
     </ClInclude>
   </ItemGroup>
